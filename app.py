@@ -1,5 +1,4 @@
 import os
-#this is python file 
 
 def get_greeting(name: str = "World") -> str:
     """Return a formatted greeting message."""
