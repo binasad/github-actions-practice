@@ -1,0 +1,25 @@
+name: cicd_lint_python_application
+
+on:
+  push:
+    paths:
+      - '**.py'
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clone code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install linter
+        run: pip install ruff
+
+      - name: Run linter
+        run: ruff check .
