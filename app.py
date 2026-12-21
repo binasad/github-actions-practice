@@ -1,14 +1,15 @@
 import os
 
-def get_greeting(name: str = "World") -> str:
-    """Return a formatted greeting message."""
-    env = os.getenv("APP_ENV", "development")
-    return f"Hello, {name}! Running in {env} mode."
-
 
 def calculate_total(prices: list[float]) -> float:
     """Calculate the sum of a list of prices."""
     return round(sum(prices), 2)
+
+
+def get_greeting(name: str = "World") -> str:
+    """Return a formatted greeting message."""
+    env = os.getenv("APP_ENV", "development")
+    return f"Hello, {name}! Running in {env} mode."
 
 
 if __name__ == "__main__":
