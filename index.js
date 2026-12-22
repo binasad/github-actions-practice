@@ -1,5 +1,4 @@
 const express = require("express");
-// it will work
 const app = express();
 const PORT = process.env.PORT || 3000;
 
