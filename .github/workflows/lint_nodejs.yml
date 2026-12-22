@@ -3,6 +3,7 @@ name: Lint Node.js Application
 on:
   push:
     paths: '*.js'
+  workflow_dispatch:
 
 jobs:
   lint:
