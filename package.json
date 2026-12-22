@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
-    "lint": ""
+    "lint": "eslint ."
   },
   "dependencies": {
     "express": "^4.21.2"
